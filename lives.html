@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ဘောလုံးပွဲကြည့်ရန် | 555 Sport Official</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="page-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a class="brand" href="index.html" aria-label="555 Sport Official Home">
+          <img src="PNG/logo.png" alt="555 Sport Official Logo" />
+        </a>
+
+        <div class="nav-bottom">
+          <ul class="nav-links">
+            <li><a href="index.html">ပင်မ</a></li>
+            <li><a href="news.html">သတင်းများ</a></li>
+            <li><a class="active" href="lives.html" aria-current="page">ဘောလုံးပွဲကြည့်ရန်</a></li>
+            <li><a href="fixture.html">ပွဲစဉ်များ</a></li>
+            <li><a href="result.html">ရလဒ်</a></li>
+          </ul>
+
+          <div class="support-menu">
+            <button class="support-btn" type="button" id="supportBtn" aria-expanded="false" aria-controls="supportDropdown">
+              <span class="support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2C7.03 2 3 6.03 3 11v4c0 1.1.9 2 2 2h1v-6H5c0-3.86 3.14-7 7-7s7 3.14 7 7h-1v6h1c1.1 0 2-.9 2-2v-4c0-4.97-4.03-9-9-9z"></path>
+                  <path d="M9 18h2.2c.35.6.98 1 1.8 1h2c1.1 0 2-.9 2-2h-2c0 .55-.45 1-1 1h-1c-.55 0-1-.45-1-1H9v1z"></path>
+                </svg>
+              </span>
+              <span>ဆက်သွယ်ရန်</span>
+            </button>
+
+            <div class="support-dropdown" id="supportDropdown">
+              <a href="https://t.me/Official555sport" target="_blank" rel="noopener">
+                <img src="PNG/Telegram.png" alt="Telegram" />
+                <span>Telegram</span>
+              </a>
+
+              <a href="viber://chat?number=%2B959666666993">
+                <img src="PNG/Viber.png" alt="Viber" />
+                <span>Viber</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+     <!-- Ads Banner -->
+<section class="ads-banner-section">
+  <a href="https://t.me/Official555sport" target="_blank" class="ads-banner">
+    <div class="ads-label"></div>
+
+    <img 
+      src="PNG/ads.png" 
+      alt="555 Sport Official Advertisement Banner"
+    />
+
+    <div class="ads-overlay">
+      <span></span>
+      <strong></strong>
+    </div>
+  </a>
+</section>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="watch-hero">
+      <div class="watch-hero-content">
+        <span class="live-badge">
+          <span class="live-dot"></span>
+          LIVE MATCH CENTER
+        </span>
+
+        <h1>ဘောလုံးပွဲကြည့်ရန်နှင့် Live Score</h1>
+
+        <p>
+          ယနေ့ကစားနေသော ပွဲစဉ်များ၊ live score၊ ပွဲကြိုသုံးသပ်ချက်၊
+          hot matches နှင့် ဆက်သွယ်ရန် channel များကို တစ်နေရာတည်းတွင် ကြည့်ရှုနိုင်ပါသည်။
+        </p>
+
+        <div class="watch-actions">
+          <a href="#live-score" class="primary-btn">Live Score ကြည့်ရန်</a>
+          <a href="#prediction-list" class="outline-btn">ပွဲကြိုသုံးသပ်ချက်</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Score -->
+    <section class="section live-score-section" id="live-score">
+      <div class="section-title">
+        <span>Live Score</span>
+        <h2>ယနေ့ Live Score Center</h2>
+      </div>
+
+      <div class="live-layout">
+        <div class="live-frame-card">
+          <div class="frame-header">
+            <div>
+              <h3>Live Match Frame</h3>
+              <p>Provider မှပေးသော live score iframe URL ကို ထည့်သုံးနိုင်သည်။</p>
+            </div>
+
+            <span class="status-pill">
+              <span class="live-dot"></span>
+              Live
+            </span>
+          </div>
+
+          <div class="live-frame">
+            <!--
+              Real live score widget သုံးချင်ရင် အောက်က iframe ကို ဒီလိုပြောင်းပါ။
+              <iframe src="YOUR_LIVE_SCORE_WIDGET_URL" title="Live Score Frame" loading="lazy" allowfullscreen></iframe>
+            -->
+            <iframe
+              title="Live Score Frame"
+              loading="lazy"
+              allowfullscreen
+              srcdoc='
+                <!doctype html>
+                <html>
+                  <head>
+                    <meta charset="UTF-8">
+                    <style>
+                      body{margin:0;font-family:Arial,sans-serif;background:#071225;color:#fff;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center;}
+                      .box{max-width:520px;padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.04);}
+                      .live{display:inline-block;margin-bottom:12px;padding:7px 12px;border-radius:999px;background:rgba(255,59,48,.18);color:#ff7b7b;font-weight:700;}
+                      h2{margin:0 0 10px;font-size:28px;}
+                      p{margin:0;color:#b9c2d6;line-height:1.6;}
+                    </style>
+                  </head>
+                  <body>
+                    <div class="box">
+                      <span class="live">LIVE SCORE FRAME</span>
+                      <h2>Widget URL ထည့်ရန်</h2>
+                      <p>ဒီနေရာမှာ Live Score Provider ကပေးတဲ့ iframe URL ကို ထည့်ပါ။</p>
+                    </div>
+                  </body>
+                </html>'>
+            </iframe>
+          </div>
+
+          <div class="quick-stats">
+            <div class="stat-box">
+              <span>ယနေ့ Live ပွဲ</span>
+              <strong>12</strong>
+            </div>
+            <div class="stat-box">
+              <span>ပြီးဆုံးပွဲ</span>
+              <strong>8</strong>
+            </div>
+            <div class="stat-box">
+              <span>မကြာခင်ပွဲ</span>
+              <strong>5</strong>
+            </div>
+          </div>
+
+          <p class="frame-note">
+            မှတ်ချက် — အထက်ပါ frame သည် placeholder ဖြစ်သည်။ Live score အမှန်ပြရန် provider iframe URL လိုအပ်သည်။
+          </p>
+        </div>
+
+        <aside class="today-match-panel">
+          <div class="panel-title">
+            <h3>ယနေ့ Hot Matches</h3>
+            <span>Today</span>
+          </div>
+
+          <article class="match-card live">
+            <div class="match-top">
+              <span>Premier League</span>
+              <strong>Live</strong>
+            </div>
+
+            <div class="teams">
+              <div>
+                <p>Liverpool</p>
+                <b>2</b>
+              </div>
+
+              <span class="vs">VS</span>
+
+              <div>
+                <p>Chelsea</p>
+                <b>1</b>
+              </div>
+            </div>
+
+            <div class="match-footer">
+              <span class="live-minute">72'</span>
+              <a href="#prediction-list">အသေးစိတ်ကြည့်ရန်</a>
+            </div>
+          </article>
+
+          <article class="match-card">
+            <div class="match-top">
+              <span>La Liga</span>
+              <strong>20:30</strong>
+            </div>
+
+            <div class="teams">
+              <div>
+                <p>Barcelona</p>
+                <b>-</b>
+              </div>
+
+              <span class="vs">VS</span>
+
+              <div>
+                <p>Real Madrid</p>
+                <b>-</b>
+              </div>
+            </div>
+
+            <div class="match-footer">
+              <span>Upcoming</span>
+              <a href="#prediction-list">ပွဲကြိုဖတ်ရန်</a>
+            </div>
+          </article>
+
+          <article class="match-card">
+            <div class="match-top">
+              <span>Champions League</span>
+              <strong>01:30</strong>
+            </div>
+
+            <div class="teams">
+              <div>
+                <p>Bayern</p>
+                <b>-</b>
+              </div>
+
+              <span class="vs">VS</span>
+
+              <div>
+                <p>PSG</p>
+                <b>-</b>
+              </div>
+            </div>
+
+            <div class="match-footer">
+              <span>Tonight</span>
+              <a href="#prediction-list">ပွဲကြိုဖတ်ရန်</a>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Prediction -->
+    <section class="section" id="prediction-list">
+      <div class="section-title">
+        <span>Prediction</span>
+        <h2>ဘောလုံးပွဲကြိုသုံးသပ်ချက်များ</h2>
+      </div>
+
+      <div class="prediction-grid">
+        <article class="prediction-card">
+          <div class="prediction-league">Premier League</div>
+          <h3>Liverpool vs Chelsea</h3>
+          <p>
+            Liverpool အသင်းသည် အိမ်ကွင်းအားသာချက်ရှိပြီး တိုက်စစ်ပိုင်းတွင် ပိုမိုထိရောက်နိုင်သည်။
+            Chelsea အနေဖြင့် counter attack ကို အဓိကထားလာနိုင်သည်။
+          </p>
+
+          <div class="prediction-info">
+            <span>ခန့်မှန်းရလဒ်</span>
+            <strong>2 - 1</strong>
+          </div>
+        </article>
+
+        <article class="prediction-card">
+          <div class="prediction-league">La Liga</div>
+          <h3>Barcelona vs Real Madrid</h3>
+          <p>
+            El Clasico ပွဲစဉ်ဖြစ်သောကြောင့် အပြိုင်အဆိုင်ပြင်းထန်နိုင်ပြီး ဂိုးများများရှိနိုင်သောပွဲဖြစ်သည်။
+          </p>
+
+          <div class="prediction-info">
+            <span>ခန့်မှန်းရလဒ်</span>
+            <strong>2 - 2</strong>
+          </div>
+        </article>
+
+        <article class="prediction-card">
+          <div class="prediction-league">Champions League</div>
+          <h3>Bayern vs PSG</h3>
+          <p>
+            နှစ်သင်းလုံးတိုက်စစ်အားကောင်းသဖြင့် ပွဲအရှိန်မြန်ပြီး ဂိုးသွင်းခွင့်များစွာ ရနိုင်သည်။
+          </p>
+
+          <div class="prediction-info">
+            <span>ခန့်မှန်းရလဒ်</span>
+            <strong>3 - 2</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Channels -->
+    <section class="section channels-section">
+      <div class="section-title">
+        <span>Contact</span>
+        <h2>ဆက်သွယ်ရန် Channel များ</h2>
+      </div>
+
+      <div class="channel-grid">
+        <a class="channel-card" href="https://t.me/Official555sport" target="_blank" rel="noopener">
+          <img src="PNG/Telegram.png" alt="Telegram" />
+          <div>
+            <h3>Telegram</h3>
+            <p>@Official555sport</p>
+          </div>
+        </a>
+
+        <a class="channel-card" href="viber://chat?number=%2B959666666993">
+          <img src="PNG/Viber.png" alt="Viber" />
+          <div>
+            <h3>Viber</h3>
+            <p>09 666 666 993</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="PNG/logo.png" alt="555 Sport Official Logo" />
+    <p>© 2026 555 Sport Official. ဘောလုံးသတင်းနှင့် Live Score များကို နေ့စဉ်ဖော်ပြသည်။</p>
+  </footer>
+
+  <script>
+    const supportBtn = document.getElementById("supportBtn");
+    const supportDropdown = document.getElementById("supportDropdown");
+
+    if (supportBtn && supportDropdown) {
+      supportBtn.addEventListener("click", function (event) {
+        event.stopPropagation();
+        const isOpen = supportDropdown.classList.toggle("show");
+        supportBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+
+      document.addEventListener("click", function () {
+        supportDropdown.classList.remove("show");
+        supportBtn.setAttribute("aria-expanded", "false");
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          supportDropdown.classList.remove("show");
+          supportBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+  </script>
+</body>
+</html>

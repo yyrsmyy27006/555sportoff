@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>သတင်းများ | 555 Sport Official</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+
+  <!-- Header / Navbar -->
+  <header class="page-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a class="brand" href="index.html" aria-label="555 Sport Official Home">
+          <img src="PNG/logo.png" alt="555 Sport Official Logo" />
+        </a>
+
+        <div class="nav-bottom">
+          <ul class="nav-links">
+            <li><a href="index.html">ပင်မ</a></li>
+            <li><a class="active" href="news.html">သတင်းများ</a></li>
+            <li><a href="lives.html" aria-current="page">ဘောလုံးပွဲကြည့်ရန်</a></li>
+            <li><a href="fixture.html">ပွဲစဉ်များ</a></li>
+            <li><a href="result.html">ရလဒ်</a></li>
+          </ul>
+
+          <div class="support-menu">
+            <button class="support-btn" type="button" id="supportBtn" aria-expanded="false" aria-controls="supportDropdown">
+              <span class="support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2C7.03 2 3 6.03 3 11v4c0 1.1.9 2 2 2h1v-6H5c0-3.86 3.14-7 7-7s7 3.14 7 7h-1v6h1c1.1 0 2-.9 2-2v-4c0-4.97-4.03-9-9-9z"></path>
+                  <path d="M9 18h2.2c.35.6.98 1 1.8 1h2c1.1 0 2-.9 2-2h-2c0 .55-.45 1-1 1h-1c-.55 0-1-.45-1-1H9v1z"></path>
+                </svg>
+              </span>
+              <span>ဆက်သွယ်ရန်</span>
+            </button>
+
+            <div class="support-dropdown" id="supportDropdown">
+              <a href="https://t.me/Official555sport" target="_blank" rel="noopener">
+                <img src="PNG/Telegram.png" alt="Telegram" />
+                <span>Telegram</span>
+              </a>
+
+              <a href="viber://chat?number=%2B959666666993">
+                <img src="PNG/Viber.png" alt="Viber" />
+                <span>Viber</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Ads Banner -->
+<section class="ads-banner-section">
+  <a href="https://t.me/Official555sport" target="_blank" class="ads-banner">
+    <div class="ads-label"></div>
+
+    <img 
+      src="PNG/ads.png" 
+      alt="555 Sport Official Advertisement Banner"
+    />
+
+    <div class="ads-overlay">
+      <span></span>
+      <strong></strong>
+    </div>
+  </a>
+</section>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-title">
+        <span>News</span>
+        <h2>အဓိက ဘောလုံးသတင်း</h2>
+      </div>
+
+      <div class="news-layout">
+        <article class="main-news-card">
+          <img src="PNG/Blog.jpg" alt="Liverpool News" />
+          <div class="news-body">
+            <p class="tag">Liverpool News</p>
+            <h3>Konaté နှင့် Liverpool အနာဂတ် ဆွေးနွေးမှုများ စတင်</h3>
+            <p>
+              Liverpool အသင်းသည် ခံစစ်ပိုင်းကို ပိုမိုတည်ငြိမ်စေရန်
+              အဓိကကစားသမားများနှင့် စာချုပ်ဆိုင်ရာ ဆွေးနွေးမှုများ
+              ဆက်လက်လုပ်ဆောင်နေသည်။
+            </p>
+          </div>
+        </article>
+
+        <div class="side-news">
+          <article>
+            <span>Transfer</span>
+            <h3>နွေဈေးကွက်အတွက် ကလပ်အသင်းကြီးများ ပြင်ဆင်နေ</h3>
+            <p>တိုက်စစ်မှူး၊ ကွင်းလယ်နှင့် ခံစစ်နေရာများတွင် အားဖြည့်ရန် စီစဉ်နေကြသည်။</p>
+          </article>
+
+          <article>
+            <span>Premier League</span>
+            <h3>အမှတ်ပေးဇယား ထိပ်ဆုံးနေရာအတွက် ပြိုင်ဆိုင်မှု ပြင်းထန်</h3>
+            <p>ရာသီကုန်ပိုင်းအတွင်း ပွဲတိုင်း၏ ရလဒ်သည် ချန်ပီယံဆုလမ်းကြောင်းကို ဆုံးဖြတ်နိုင်သည်။</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="PNG/logo.png" alt="555 Sport Official Logo" />
+    <p>© 2026 555 Sport Official. ဘောလုံးသတင်းများကို မြန်မာဘာသာဖြင့် နေ့စဉ်ဖော်ပြသည်။</p>
+  </footer>
+
+  <script>
+  const supportBtn = document.getElementById("supportBtn");
+  const supportDropdown = document.getElementById("supportDropdown");
+
+  if (supportBtn && supportDropdown) {
+    supportBtn.addEventListener("click", function (event) {
+      event.stopPropagation();
+      supportDropdown.classList.toggle("show");
+    });
+
+    document.addEventListener("click", function () {
+      supportDropdown.classList.remove("show");
+    });
+  }
+</script>
+
+</body>
+</html>
